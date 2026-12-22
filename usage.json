@@ -1,0 +1,15 @@
+{
+  "workspace": "C:\\Users\\DELL\\Documents\\Skydive\\FOUNDRY",
+  "sessions": 3,
+  "models": {
+    "gpt-6.2-sol": {
+      "input": 523813,
+      "cache_write": 0,
+      "cache_read": 52107965,
+      "output": 100979,
+      "first": "2026-12-21T16:29:46.500Z",
+      "last": "2026-12-21T17:34:16.767Z",
+      "sessions": 3
+    }
+  }
+}
