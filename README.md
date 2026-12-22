@@ -1,6 +1,6 @@
 # FOUNDRY
 
-**Team:** FOUNDRY (Harry Makoni, solo)
+**Team:** HJM (Harry Makoni, solo). **Project:** FOUNDRY
 **Track:** Exposure, Dark Factory Hackathon (Starfield Labs x BAND), December 2026
 **Submitted:** Stage 1
 
